@@ -1,12 +1,72 @@
-# Wawawewa
+# Hello World Code Examples
 
-This is a newly created file on the `borat` branch in the `XETesting/expert` repository.
+**Wawawewa!** Very nice! Here are classic Hello World examples in various programming languages.
 
-## Content
+## Python
 
-**Wawawewa!** Very nice!
+```python
+print("Hello, World!")
+```
 
-- Item 1: Created via connected GitHub tool
-- Item 2: Markdown format
+## JavaScript (Node.js)
 
-> Borat approves this file.
+```javascript
+console.log("Hello, World!");
+```
+
+## Java
+
+```java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+```
+
+## C
+
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Hello, World!\n");
+    return 0;
+}
+```
+
+## Go
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Hello, World!")
+}
+```
+
+## Rust
+
+```rust
+fn main() {
+    println!("Hello, World!");
+}
+```
+
+## C#
+
+```csharp
+using System;
+
+class Program {
+    static void Main() {
+        Console.WriteLine("Hello, World!");
+    }
+}
+```
+
+> Borat approves this file. Very nice!
+
+*Updated via GitHub connected tools on the `borat` branch.*
